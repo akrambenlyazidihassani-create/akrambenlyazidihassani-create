@@ -37,6 +37,9 @@
 | :--- | :--- | :--- |
 | [**OCP Onboarding & Internship Platform**](https://github.com/akrambenlyazidihassani-create/ocp-onboarding-platform) | `Java 17` `Spring Boot` `Angular` `PostgreSQL` `Docker` `CI/CD` | Enterprise HR/IT digitalization platform for onboarding workflows, deliverables, and validation for 200+ users. |
 | [**EMSI PFA – Digital Internship Platform**](https://github.com/akrambenlyazidihassani-create/emsi-pfa-internships) | `Java` `Spring Boot` `Hibernate` `MySQL` `React` `Bootstrap` | Academic PoC for tutor assignment, milestone planning, automated notifications, and report submissions. |
+| [**Atlas Claims Engine**](https://github.com/akrambenlyazidihassani-create/atlas-claims-engine) | `Java 17` `Spring Boot 3` `Angular 17` `Apache Kafka` `PostgreSQL` `Docker` | Event-driven insurance/banking claims processing microservices with OpenAPI, JUnit 5, Kafka events & CI/CD. |
+| [**PulseBoard TS**](https://github.com/akrambenlyazidihassani-create/pulseboard-ts) | `TypeScript` `React 18` `Node.js` `WebSockets / SSE` `CI/CD` | Realtime collaborative Kanban board for Agile IT teams with live event broadcast & automated unit tests. |
+| [**Ops Copilot RAG**](https://github.com/akrambenlyazidihassani-create/ops-copilot-rag) | `Python` `FastAPI` `RAG` `Docker` `Kubernetes` `GitHub Actions` | AI DevOps / Run Support N1-N2 assistant analyzing K8s/DB incident logs against runbooks with remediation commands. |
 
 ---
 
